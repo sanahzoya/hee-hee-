@@ -1,0 +1,16 @@
+# Goal: Print a title for the project
+print("--- My Daily Routine ---")
+
+# Goal: Display routine steps in a clear sequence
+print("1. Wake up at 7:00 AM")
+print("2. Attend school until 3:oo PM")
+print("3. Play sports and relax")
+print("4. Study and complete assignments")
+
+# Goal: Calculate total study hours for a week using multiplication
+# Change '2' to your actual daily study hours
+daily_study_hours = 2
+weekly_study_hours = daily_study_hours * 7
+
+# Goal: Display both a sentence and the calculation result 
+print("Total study hours for a week:", weekly_study_hours)
